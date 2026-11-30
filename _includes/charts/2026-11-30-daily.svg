@@ -1,0 +1,26 @@
+<svg class="chart is-line" viewBox="0 0 720 320" role="img" aria-label="Line chart of the US 2-year Treasury yield from June to November 2026, rising from about 4.05% to a peak near 4.92% in late September and easing to 4.61%." preserveAspectRatio="xMinYMin meet">
+<line class="chart-grid" x1="0" x2="646" y1="290.0" y2="290.0"/>
+<text class="chart-axis" x="720" y="295.0" text-anchor="end">3.5%</text>
+<line class="chart-grid" x1="0" x2="646" y1="197.3" y2="197.3"/>
+<text class="chart-axis" x="720" y="202.3" text-anchor="end">4.0%</text>
+<line class="chart-grid" x1="0" x2="646" y1="104.7" y2="104.7"/>
+<line class="chart-grid" x1="0" x2="646" y1="12.0" y2="12.0"/>
+<text class="chart-axis" x="720" y="17.0" text-anchor="end">5.0%</text>
+<line class="chart-tick" x1="0.0" x2="0.0" y1="290" y2="295"/>
+<text class="chart-axis" x="0.0" y="312" text-anchor="start">Jun 2026</text>
+<line class="chart-tick" x1="109.5" x2="109.5" y1="290" y2="295"/>
+<text class="chart-axis" x="109.5" y="312" text-anchor="start">Jul</text>
+<line class="chart-tick" x1="222.6" x2="222.6" y1="290" y2="295"/>
+<text class="chart-axis" x="222.6" y="312" text-anchor="start">Aug</text>
+<line class="chart-tick" x1="335.8" x2="335.8" y1="290" y2="295"/>
+<text class="chart-axis" x="335.8" y="312" text-anchor="start">Sep</text>
+<line class="chart-tick" x1="445.3" x2="445.3" y1="290" y2="295"/>
+<text class="chart-axis" x="445.3" y="312" text-anchor="start">Oct</text>
+<line class="chart-tick" x1="558.4" x2="558.4" y1="290" y2="295"/>
+<text class="chart-axis" x="558.4" y="312" text-anchor="start">Nov</text>
+<line class="chart-base" x1="0" x2="646" y1="290" y2="290"/>
+<path class="chart-line" d="M0.0,188.1 L3.6,188.1 L7.3,182.5 L10.9,188.1 L14.6,165.8 L25.5,169.5 L29.2,173.2 L32.8,173.2 L36.5,188.1 L40.1,180.7 L51.1,184.4 L54.7,188.1 L58.4,160.3 L62.0,162.1 L76.6,152.9 L80.3,167.7 L83.9,176.9 L87.6,180.7 L91.2,184.4 L102.2,178.8 L105.8,171.4 L109.5,165.8 L113.1,171.4 L127.7,173.2 L131.4,162.1 L135.0,158.4 L138.7,167.7 L142.3,158.4 L153.3,149.1 L156.9,164.0 L160.6,173.2 L164.2,167.7 L167.9,164.0 L178.8,158.4 L182.5,149.1 L186.1,139.9 L189.8,128.8 L193.4,136.2 L204.4,139.9 L208.0,149.1 L211.7,156.6 L215.3,154.7 L219.0,145.4 L229.9,151.0 L233.6,160.3 L237.2,164.0 L240.9,151.0 L244.5,162.1 L255.5,151.0 L259.1,156.6 L262.8,160.3 L266.4,169.5 L270.1,165.8 L281.0,162.1 L284.7,162.1 L288.3,162.1 L292.0,162.1 L295.6,152.9 L306.6,152.9 L310.2,165.8 L313.9,162.1 L317.5,160.3 L321.2,134.3 L332.1,134.3 L335.8,125.1 L339.4,125.1 L343.1,134.3 L346.7,128.8 L361.3,125.1 L365.0,117.6 L368.6,93.5 L372.3,80.6 L383.2,76.9 L386.9,73.2 L390.5,60.2 L394.2,73.2 L397.8,56.5 L408.8,56.5 L412.4,65.7 L416.1,39.8 L419.7,36.1 L423.4,47.2 L434.3,26.8 L438.0,32.4 L441.6,34.2 L445.3,52.8 L448.9,43.5 L459.9,41.7 L463.5,50.9 L467.2,54.6 L470.8,58.3 L474.5,49.1 L489.1,50.9 L492.7,45.4 L496.4,54.6 L500.0,60.2 L511.0,54.6 L514.6,50.9 L518.3,47.2 L521.9,76.9 L525.6,69.5 L536.5,71.3 L540.2,67.6 L543.8,73.2 L547.5,84.3 L551.1,93.5 L562.1,88.0 L565.7,84.3 L569.4,89.8 L573.0,112.1 L576.7,102.8 L587.6,93.5 L591.3,62.0 L598.6,37.9 L602.2,34.2 L613.2,43.5 L616.8,49.1 L620.5,49.1 L624.1,56.5 L627.8,80.6 L638.7,80.6 L642.4,80.6 L646.0,84.3"/>
+<circle class="chart-dot" cx="646.0" cy="84.3" r="3.5"/>
+<rect class="chart-flag" x="650" y="70.3" width="70" height="28"/>
+<text class="chart-flag-text" x="716" y="90.3" text-anchor="end">4.61%</text>
+</svg>
