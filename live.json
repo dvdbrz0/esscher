@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-04T06:45:52Z",
+ "asof": "2026-12-04T08:47:05Z",
  "source": "CNBC",
  "note": "Delayed by at least 15 minutes.",
  "quotes": [
@@ -27,22 +27,22 @@
   {
    "label": "US 10Y",
    "value": "5.06%",
-   "time": "2026-12-04T06:45:52Z",
+   "time": "2026-12-04T08:47:05Z",
    "change": "−1 bp",
    "dir": "down"
   },
   {
    "label": "Gold",
-   "value": "$3,674",
-   "time": "2026-12-04T06:36:05Z",
+   "value": "$3,671",
+   "time": "2026-12-04T08:37:11Z",
    "change": "−2.6%",
    "dir": "down"
   },
   {
    "label": "Brent",
-   "value": "$92.42",
-   "time": "2026-12-04T06:36:02Z",
-   "change": "−0.6%",
+   "value": "$91.45",
+   "time": "2026-12-04T08:37:12Z",
+   "change": "−1.6%",
    "dir": "down"
   }
  ]
