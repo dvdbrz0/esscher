@@ -1,0 +1,6 @@
+<svg class="spark" viewBox="0 0 320 64" role="img" aria-label="US initial jobless claims, weekly" preserveAspectRatio="xMinYMin meet">
+<line class="spark-rule" x1="0" x2="314" y1="6.0" y2="6.0"/>
+<line class="spark-rule" x1="0" x2="314" y1="58.0" y2="58.0"/>
+<path class="spark-line" d="M0.0,6.0 L12.6,9.2 L25.1,20.9 L37.7,19.8 L50.2,19.8 L62.8,28.3 L75.4,49.5 L87.9,40.0 L100.5,37.8 L113.0,25.1 L125.6,30.4 L138.2,33.6 L150.7,30.4 L163.3,30.4 L175.8,40.0 L188.4,40.0 L201.0,38.9 L213.5,40.0 L226.1,37.8 L238.6,43.1 L251.2,43.1 L263.8,47.4 L276.3,35.7 L288.9,35.7 L301.4,47.4 L314.0,58.0"/>
+<circle class="spark-dot" cx="314.0" cy="58.0" r="3.5"/>
+</svg>

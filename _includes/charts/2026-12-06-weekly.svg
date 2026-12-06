@@ -1,0 +1,20 @@
+<svg class="chart is-line" viewBox="0 0 720 320" role="img" aria-label="Line chart of bitcoin over three months, peaking at $86,602.91 on 21 September and falling steeply in early December to $45,358.29 on 4 December." preserveAspectRatio="xMinYMin meet">
+<line class="chart-grid" x1="0" x2="646" y1="290.0" y2="290.0"/>
+<line class="chart-grid" x1="0" x2="646" y1="197.3" y2="197.3"/>
+<text class="chart-axis" x="720" y="202.3" text-anchor="end">$60,000</text>
+<line class="chart-grid" x1="0" x2="646" y1="104.7" y2="104.7"/>
+<text class="chart-axis" x="720" y="109.7" text-anchor="end">$80,000</text>
+<line class="chart-grid" x1="0" x2="646" y1="12.0" y2="12.0"/>
+<text class="chart-axis" x="720" y="17.0" text-anchor="end">$100,000</text>
+<line class="chart-tick" x1="181.5" x2="181.5" y1="290" y2="295"/>
+<text class="chart-axis" x="181.5" y="312" text-anchor="start">Oct 2026</text>
+<line class="chart-tick" x1="406.5" x2="406.5" y1="290" y2="295"/>
+<text class="chart-axis" x="406.5" y="312" text-anchor="start">Nov</text>
+<line class="chart-tick" x1="624.2" x2="624.2" y1="290" y2="295"/>
+<text class="chart-axis" x="624.2" y="312" text-anchor="start">Dec</text>
+<line class="chart-base" x1="0" x2="646" y1="290" y2="290"/>
+<path class="chart-line" d="M0.0,103.0 L7.3,108.8 L14.5,111.9 L21.8,112.7 L29.0,120.6 L36.3,117.8 L43.6,117.3 L50.8,119.3 L58.1,113.2 L65.3,125.0 L72.6,122.5 L79.8,121.3 L87.1,100.5 L94.4,99.0 L101.6,99.4 L108.9,74.1 L116.1,76.1 L123.4,84.4 L130.7,84.4 L137.9,86.0 L145.2,84.3 L152.4,84.0 L159.7,88.4 L166.9,87.9 L174.2,88.2 L181.5,82.2 L188.7,83.8 L196.0,82.6 L203.2,74.6 L210.5,77.9 L217.8,78.9 L225.0,89.5 L232.3,96.9 L239.5,92.9 L246.8,91.2 L254.0,87.6 L261.3,96.5 L268.6,90.3 L275.8,97.4 L283.1,94.7 L290.3,97.7 L297.6,98.3 L304.9,95.3 L312.1,96.1 L319.4,91.0 L326.6,86.1 L333.9,98.6 L341.1,99.7 L348.4,101.0 L355.7,104.6 L362.9,104.6 L370.2,100.9 L377.4,98.8 L384.7,115.0 L392.0,117.6 L399.2,116.6 L406.5,112.8 L413.7,120.1 L421.0,117.0 L428.2,102.8 L435.5,123.5 L442.8,124.4 L450.0,124.4 L457.3,129.8 L464.5,126.8 L471.8,133.8 L479.1,132.6 L486.3,144.8 L493.6,159.1 L500.8,178.2 L508.1,172.8 L515.3,174.8 L522.6,174.7 L529.9,183.5 L537.1,188.5 L544.4,202.9 L551.6,196.9 L558.9,191.9 L566.2,191.7 L573.4,198.5 L580.7,195.6 L587.9,195.0 L595.2,198.0 L602.4,200.5 L609.7,197.5 L617.0,199.5 L624.2,199.1 L631.5,202.6 L638.7,230.9 L646.0,265.2"/>
+<circle class="chart-dot" cx="646.0" cy="265.2" r="3.5"/>
+<rect class="chart-flag" x="650" y="251.2" width="70" height="28"/>
+<text class="chart-flag-text" x="716" y="271.2" text-anchor="end">$45,358.29</text>
+</svg>
