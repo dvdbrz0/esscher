@@ -1,0 +1,30 @@
+<svg class="chart is-line" viewBox="0 0 720 320" role="img" aria-label="Line chart of the effective federal funds rate from July to December 2026, flat near 3.63% until a step to about 3.88% in mid-September." preserveAspectRatio="xMinYMin meet">
+<line class="chart-grid" x1="0" x2="646" y1="290.0" y2="290.0"/>
+<text class="chart-axis" x="720" y="295.0" text-anchor="end">3.5%</text>
+<line class="chart-grid" x1="0" x2="646" y1="234.4" y2="234.4"/>
+<text class="chart-axis" x="720" y="239.4" text-anchor="end">3.6%</text>
+<line class="chart-grid" x1="0" x2="646" y1="178.8" y2="178.8"/>
+<text class="chart-axis" x="720" y="183.8" text-anchor="end">3.7%</text>
+<line class="chart-grid" x1="0" x2="646" y1="123.2" y2="123.2"/>
+<text class="chart-axis" x="720" y="128.2" text-anchor="end">3.8%</text>
+<line class="chart-grid" x1="0" x2="646" y1="67.6" y2="67.6"/>
+<line class="chart-grid" x1="0" x2="646" y1="12.0" y2="12.0"/>
+<text class="chart-axis" x="720" y="17.0" text-anchor="end">4.0%</text>
+<line class="chart-tick" x1="0.0" x2="0.0" y1="290" y2="295"/>
+<text class="chart-axis" x="0.0" y="312" text-anchor="start">Jul 2026</text>
+<line class="chart-tick" x1="125.9" x2="125.9" y1="290" y2="295"/>
+<text class="chart-axis" x="125.9" y="312" text-anchor="start">Aug</text>
+<line class="chart-tick" x1="251.9" x2="251.9" y1="290" y2="295"/>
+<text class="chart-axis" x="251.9" y="312" text-anchor="start">Sep</text>
+<line class="chart-tick" x1="373.8" x2="373.8" y1="290" y2="295"/>
+<text class="chart-axis" x="373.8" y="312" text-anchor="start">Oct</text>
+<line class="chart-tick" x1="499.7" x2="499.7" y1="290" y2="295"/>
+<text class="chart-axis" x="499.7" y="312" text-anchor="start">Nov</text>
+<line class="chart-tick" x1="621.6" x2="621.6" y1="290" y2="295"/>
+<text class="chart-axis" x="621.6" y="312" text-anchor="start">Dec</text>
+<line class="chart-base" x1="0" x2="646" y1="290" y2="290"/>
+<path class="chart-line" d="M0.0,217.7 L4.1,217.7 L8.1,217.7 L12.2,217.7 L16.3,217.7 L20.3,217.7 L24.4,217.7 L28.4,223.3 L32.5,223.3 L36.6,223.3 L40.6,223.3 L44.7,223.3 L48.8,223.3 L52.8,217.7 L56.9,217.7 L60.9,217.7 L65.0,217.7 L69.1,217.7 L73.1,217.7 L77.2,217.7 L81.3,217.7 L85.3,217.7 L89.4,217.7 L93.4,217.7 L97.5,217.7 L101.6,217.7 L105.6,217.7 L109.7,217.7 L113.8,217.7 L117.8,217.7 L121.9,217.7 L125.9,217.7 L130.0,217.7 L134.1,217.7 L138.1,217.7 L142.2,217.7 L146.3,217.7 L150.3,217.7 L154.4,217.7 L158.5,217.7 L162.5,217.7 L166.6,217.7 L170.6,217.7 L174.7,217.7 L178.8,217.7 L182.8,217.7 L186.9,217.7 L191.0,217.7 L195.0,217.7 L199.1,217.7 L203.1,217.7 L207.2,217.7 L211.3,217.7 L215.3,217.7 L219.4,217.7 L223.5,217.7 L227.5,217.7 L231.6,217.7 L235.6,217.7 L239.7,217.7 L243.8,217.7 L247.8,217.7 L251.9,217.7 L256.0,217.7 L260.0,217.7 L264.1,217.7 L268.2,217.7 L272.2,217.7 L276.3,217.7 L280.3,217.7 L284.4,217.7 L288.5,217.7 L292.5,217.7 L296.6,217.7 L300.7,217.7 L304.7,217.7 L308.8,217.7 L312.8,217.7 L316.9,78.7 L321.0,78.7 L325.0,78.7 L329.1,78.7 L333.2,78.7 L337.2,78.7 L341.3,78.7 L345.3,78.7 L349.4,78.7 L353.5,78.7 L357.5,78.7 L361.6,78.7 L365.7,78.7 L369.7,78.7 L373.8,78.7 L377.8,78.7 L381.9,78.7 L386.0,78.7 L390.0,78.7 L394.1,78.7 L398.2,78.7 L402.2,78.7 L406.3,78.7 L410.4,78.7 L414.4,78.7 L418.5,78.7 L422.5,78.7 L426.6,78.7 L430.7,78.7 L434.7,78.7 L438.8,78.7 L442.9,78.7 L446.9,78.7 L451.0,78.7 L455.0,78.7 L459.1,78.7 L463.2,78.7 L467.2,78.7 L471.3,78.7 L475.4,78.7 L479.4,78.7 L483.5,78.7 L487.5,78.7 L491.6,78.7 L495.7,78.7 L499.7,78.7 L503.8,78.7 L507.9,78.7 L511.9,78.7 L516.0,78.7 L520.1,78.7 L524.1,78.7 L528.2,78.7 L532.2,78.7 L536.3,78.7 L540.4,78.7 L544.4,78.7 L548.5,78.7 L552.6,78.7 L556.6,78.7 L560.7,78.7 L564.7,78.7 L568.8,78.7 L572.9,78.7 L576.9,78.7 L581.0,78.7 L585.1,78.7 L589.1,78.7 L593.2,78.7 L597.2,78.7 L601.3,78.7 L605.4,78.7 L609.4,78.7 L613.5,78.7 L617.6,73.2 L621.6,73.2 L625.7,73.2 L629.7,73.2 L633.8,73.2 L637.9,73.2 L641.9,73.2 L646.0,73.2"/>
+<circle class="chart-dot" cx="646.0" cy="73.2" r="3.5"/>
+<rect class="chart-flag" x="650" y="59.2" width="70" height="28"/>
+<text class="chart-flag-text" x="716" y="79.2" text-anchor="end">3.89%</text>
+</svg>
