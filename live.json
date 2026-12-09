@@ -1,49 +1,49 @@
 {
- "asof": "2026-12-08T18:10:56Z",
+ "asof": "2026-12-09T00:01:11Z",
  "source": "CNBC",
  "note": "Delayed by at least 15 minutes.",
  "quotes": [
   {
    "label": "S&P 500",
-   "value": "7,248.10",
-   "time": "2026-12-08T18:10:56Z",
-   "change": "+0.4%",
+   "value": "7,257.08",
+   "time": "2026-12-08T21:27:48Z",
+   "change": "+0.5%",
    "dir": "up"
   },
   {
    "label": "Dow",
-   "value": "50,567.92",
-   "time": "2026-12-08T18:10:56Z",
-   "change": "+0.3%",
+   "value": "50,738.80",
+   "time": "2026-12-08T21:30:37Z",
+   "change": "+0.6%",
    "dir": "up"
   },
   {
    "label": "Nasdaq",
-   "value": "24,005.92",
-   "time": "2026-12-08T18:10:56Z",
+   "value": "24,026.10",
+   "time": "2026-12-08T22:15:59Z",
    "change": "+0.8%",
    "dir": "up"
   },
   {
    "label": "US 10Y",
-   "value": "4.99%",
-   "time": "2026-12-08T18:10:55Z",
-   "change": "−2 bp",
-   "dir": "down"
+   "value": "5.01%",
+   "time": "2026-12-09T00:01:11Z",
+   "change": "+1 bp",
+   "dir": "up"
   },
   {
    "label": "Gold",
-   "value": "$3,794",
-   "time": "2026-12-08T18:00:52Z",
-   "change": "+0.2%",
-   "dir": "up"
+   "value": "$3,779",
+   "time": "2026-12-08T23:51:11Z",
+   "change": "−0.5%",
+   "dir": "down"
   },
   {
    "label": "Brent",
-   "value": "$90.15",
-   "time": "2026-12-08T18:00:53Z",
-   "change": "+0.3%",
-   "dir": "up"
+   "value": "$90.75",
+   "time": "2026-12-08T05:00:00Z",
+   "change": "0.0%",
+   "dir": "flat"
   }
  ]
 }
