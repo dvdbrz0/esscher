@@ -1,0 +1,33 @@
+<svg class="chart is-bar" viewBox="0 0 720 352" role="img" aria-label="Bar chart of November returns for ten quant funds and indices, from a 6.8% loss at Man AHL Evolution to a 2.7% gain at D.E. Shaw Oculus." preserveAspectRatio="xMinYMin meet">
+<text class="chart-label" x="0" y="26">Man AHL Evolution</text>
+<rect class="chart-bar neg" x="260.0" y="11" width="279.2" height="22"/>
+<text class="chart-value" x="254.0" y="26" text-anchor="end">−6.8%</text>
+<text class="chart-label" x="0" y="60">PivotalPath managed futures</text>
+<rect class="chart-bar neg" x="411.9" y="45" width="127.3" height="22"/>
+<text class="chart-value" x="405.9" y="60" text-anchor="end">−3.1%</text>
+<text class="chart-label" x="0" y="94">Renaissance Institutional Equities</text>
+<rect class="chart-bar neg" x="477.6" y="79" width="61.6" height="22"/>
+<text class="chart-value" x="471.6" y="94" text-anchor="end">−1.5%</text>
+<text class="chart-label" x="0" y="128">QRT Torus</text>
+<rect class="chart-bar neg" x="502.2" y="113" width="36.9" height="22"/>
+<text class="chart-value" x="496.2" y="128" text-anchor="end">−0.9%</text>
+<text class="chart-label" x="0" y="162">PivotalPath equity quant</text>
+<rect class="chart-bar neg" x="526.8" y="147" width="12.3" height="22"/>
+<text class="chart-value" x="520.8" y="162" text-anchor="end">−0.3%</text>
+<text class="chart-label" x="0" y="196">Two Sigma Absolute Return Enhanced</text>
+<rect class="chart-bar" x="539.2" y="181" width="1.0" height="22"/>
+<text class="chart-value" x="545.2" y="196">0.0%</text>
+<text class="chart-label" x="0" y="230">CFM Cumulus</text>
+<rect class="chart-bar" x="539.2" y="215" width="12.3" height="22"/>
+<text class="chart-value" x="557.5" y="230">0.3%</text>
+<text class="chart-label" x="0" y="264">Renaissance Diversified Alpha</text>
+<rect class="chart-bar" x="539.2" y="249" width="53.4" height="22"/>
+<text class="chart-value" x="598.5" y="264">1.3%</text>
+<text class="chart-label" x="0" y="298">D.E. Shaw Composite</text>
+<rect class="chart-bar" x="539.2" y="283" width="73.9" height="22"/>
+<text class="chart-value" x="619.1" y="298">1.8%</text>
+<text class="chart-label" x="0" y="332">D.E. Shaw Oculus</text>
+<rect class="chart-bar" x="539.2" y="317" width="110.8" height="22"/>
+<text class="chart-value" x="656.0" y="332">2.7%</text>
+<line class="chart-zero" x1="539.2" x2="539.2" y1="2" y2="350"/>
+</svg>
