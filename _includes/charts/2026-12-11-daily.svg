@@ -1,0 +1,27 @@
+<svg class="chart is-line" viewBox="0 0 720 320" role="img" aria-label="Line chart of the VIX over six months, peaking at 35.89 on 20 November and jumping to 26.23 on 10 December." preserveAspectRatio="xMinYMin meet">
+<line class="chart-grid" x1="0" x2="646" y1="290.0" y2="290.0"/>
+<text class="chart-axis" x="720" y="295.0" text-anchor="end">10</text>
+<line class="chart-grid" x1="0" x2="646" y1="197.3" y2="197.3"/>
+<text class="chart-axis" x="720" y="202.3" text-anchor="end">20</text>
+<line class="chart-grid" x1="0" x2="646" y1="104.7" y2="104.7"/>
+<text class="chart-axis" x="720" y="109.7" text-anchor="end">30</text>
+<line class="chart-grid" x1="0" x2="646" y1="12.0" y2="12.0"/>
+<text class="chart-axis" x="720" y="17.0" text-anchor="end">40</text>
+<line class="chart-tick" x1="74.1" x2="74.1" y1="290" y2="295"/>
+<text class="chart-axis" x="74.1" y="312" text-anchor="start">Jul 2026</text>
+<line class="chart-tick" x1="183.6" x2="183.6" y1="290" y2="295"/>
+<text class="chart-axis" x="183.6" y="312" text-anchor="start">Aug</text>
+<line class="chart-tick" x1="293.0" x2="293.0" y1="290" y2="295"/>
+<text class="chart-axis" x="293.0" y="312" text-anchor="start">Sep</text>
+<line class="chart-tick" x1="398.9" x2="398.9" y1="290" y2="295"/>
+<text class="chart-axis" x="398.9" y="312" text-anchor="start">Oct</text>
+<line class="chart-tick" x1="508.3" x2="508.3" y1="290" y2="295"/>
+<text class="chart-axis" x="508.3" y="312" text-anchor="start">Nov</text>
+<line class="chart-tick" x1="614.2" x2="614.2" y1="290" y2="295"/>
+<text class="chart-axis" x="614.2" y="312" text-anchor="start">Dec</text>
+<line class="chart-base" x1="0" x2="646" y1="290" y2="290"/>
+<path class="chart-line" d="M0.0,176.8 L3.5,202.5 L7.1,218.8 L17.7,232.5 L21.2,230.6 L24.7,211.8 L28.2,230.7 L42.4,222.5 L45.9,202.1 L49.4,210.0 L53.0,207.6 L56.5,212.1 L67.1,219.1 L70.6,230.2 L74.1,228.9 L77.7,233.0 L91.8,238.4 L95.3,233.2 L98.8,226.1 L102.4,235.9 L105.9,243.4 L116.5,223.7 L120.0,229.8 L123.6,237.5 L127.1,227.6 L130.6,208.7 L141.2,209.8 L144.7,224.7 L148.3,228.5 L151.8,209.4 L155.3,210.5 L165.9,209.7 L169.4,213.9 L173.0,191.2 L176.5,224.3 L180.0,234.5 L190.6,235.7 L194.2,229.8 L197.7,236.2 L201.2,242.3 L204.7,244.6 L215.3,239.4 L218.9,241.1 L222.4,247.8 L225.9,247.1 L229.5,250.6 L240.0,241.9 L243.6,235.9 L247.1,244.7 L250.6,234.3 L254.2,242.5 L264.8,235.8 L268.3,239.5 L271.8,241.7 L275.3,248.2 L278.9,248.9 L289.5,244.4 L293.0,231.2 L296.5,241.8 L300.1,250.0 L303.6,248.0 L314.2,240.9 L317.7,237.0 L321.2,230.1 L324.8,217.3 L328.3,235.9 L338.9,224.2 L342.4,223.3 L345.9,218.6 L349.5,239.6 L353.0,245.4 L363.6,244.9 L367.1,251.0 L370.7,242.0 L374.2,237.5 L377.7,244.9 L388.3,233.8 L391.8,234.0 L395.4,231.2 L398.9,230.8 L402.4,240.8 L413.0,238.8 L416.5,243.6 L420.1,242.9 L423.6,239.9 L427.1,245.1 L437.7,241.7 L441.3,241.2 L444.8,226.3 L448.3,230.1 L451.8,197.4 L462.4,211.8 L466.0,222.3 L469.5,228.1 L473.0,206.3 L476.6,202.4 L487.1,212.3 L490.7,220.3 L494.2,226.0 L497.7,223.3 L501.3,202.7 L511.9,186.7 L515.4,189.6 L518.9,228.7 L522.4,121.5 L526.0,145.1 L536.6,198.1 L540.1,202.3 L543.6,220.6 L547.2,209.4 L550.7,203.8 L561.3,170.4 L564.8,146.7 L568.3,155.1 L571.9,119.1 L575.4,50.1 L586.0,136.0 L589.5,138.4 L593.0,120.5 L596.6,134.3 L600.1,162.0 L610.7,179.2 L614.2,204.2 L617.8,212.3 L621.3,211.6 L624.8,181.9 L635.4,167.1 L638.9,180.4 L642.5,190.6 L646.0,139.6"/>
+<circle class="chart-dot" cx="646.0" cy="139.6" r="3.5"/>
+<rect class="chart-flag" x="650" y="125.6" width="70" height="28"/>
+<text class="chart-flag-text" x="716" y="145.6" text-anchor="end">26.23</text>
+</svg>
