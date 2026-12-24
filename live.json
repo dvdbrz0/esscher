@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-24T19:29:00Z",
+ "asof": "2026-12-24T23:01:18Z",
  "source": "CNBC",
  "note": "Delayed by at least 15 minutes.",
  "quotes": [
@@ -27,14 +27,14 @@
   {
    "label": "US 10Y",
    "value": "5.03%",
-   "time": "2026-12-24T19:29:00Z",
-   "change": "+1 bp",
-   "dir": "up"
+   "time": "2026-12-24T19:30:00Z",
+   "change": "0 bp",
+   "dir": "flat"
   },
   {
    "label": "Gold",
    "value": "$3,652",
-   "time": "2026-12-24T18:44:57Z",
+   "time": "2026-12-24T23:01:18Z",
    "change": "+0.9%",
    "dir": "up"
   },
