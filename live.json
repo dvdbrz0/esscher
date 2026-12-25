@@ -7,22 +7,22 @@
    "label": "S&P 500",
    "value": "7,430.93",
    "time": "2026-12-24T00:00:00Z",
-   "change": "0.0%",
-   "dir": "flat"
+   "change": "+0.7%",
+   "dir": "up"
   },
   {
    "label": "Dow",
    "value": "50,539.15",
    "time": "2026-12-24T00:00:00Z",
-   "change": "0.0%",
-   "dir": "flat"
+   "change": "+0.9%",
+   "dir": "up"
   },
   {
    "label": "Nasdaq",
    "value": "25,187.15",
    "time": "2026-12-24T00:00:00Z",
-   "change": "0.0%",
-   "dir": "flat"
+   "change": "+0.6%",
+   "dir": "up"
   },
   {
    "label": "US 10Y",
