@@ -1,0 +1,26 @@
+<svg class="chart is-line" viewBox="0 0 720 320" role="img" aria-label="Line chart of the US 10-year minus 2-year Treasury spread since July 2026, falling from a peak in August to near zero in December." preserveAspectRatio="xMinYMin meet">
+<line class="chart-grid" x1="0" x2="646" y1="290.0" y2="290.0"/>
+<text class="chart-axis" x="720" y="295.0" text-anchor="end">0.0pp</text>
+<line class="chart-grid" x1="0" x2="646" y1="197.3" y2="197.3"/>
+<line class="chart-grid" x1="0" x2="646" y1="104.7" y2="104.7"/>
+<text class="chart-axis" x="720" y="109.7" text-anchor="end">0.4pp</text>
+<line class="chart-grid" x1="0" x2="646" y1="12.0" y2="12.0"/>
+<text class="chart-axis" x="720" y="17.0" text-anchor="end">0.6pp</text>
+<line class="chart-tick" x1="0.0" x2="0.0" y1="290" y2="295"/>
+<text class="chart-axis" x="0.0" y="312" text-anchor="start">Jul 2026</text>
+<line class="chart-tick" x1="113.8" x2="113.8" y1="290" y2="295"/>
+<text class="chart-axis" x="113.8" y="312" text-anchor="start">Aug</text>
+<line class="chart-tick" x1="227.6" x2="227.6" y1="290" y2="295"/>
+<text class="chart-axis" x="227.6" y="312" text-anchor="start">Sep</text>
+<line class="chart-tick" x1="337.7" x2="337.7" y1="290" y2="295"/>
+<text class="chart-axis" x="337.7" y="312" text-anchor="start">Oct</text>
+<line class="chart-tick" x1="451.5" x2="451.5" y1="290" y2="295"/>
+<text class="chart-axis" x="451.5" y="312" text-anchor="start">Nov</text>
+<line class="chart-tick" x1="561.6" x2="561.6" y1="290" y2="295"/>
+<text class="chart-axis" x="561.6" y="312" text-anchor="start">Dec</text>
+<line class="chart-base" x1="0" x2="646" y1="290" y2="290"/>
+<path class="chart-line" d="M0.0,146.4 L3.7,127.8 L18.4,127.8 L22.0,123.2 L25.7,127.8 L29.4,113.9 L33.0,127.8 L44.0,123.2 L47.7,104.7 L51.4,95.4 L55.1,100.0 L58.7,118.6 L69.7,109.3 L73.4,118.6 L77.1,123.2 L80.8,132.5 L84.4,123.2 L95.4,132.5 L99.1,127.8 L102.8,81.5 L106.4,81.5 L110.1,72.2 L121.1,81.5 L124.8,90.8 L128.5,81.5 L132.1,86.1 L135.8,76.9 L146.8,72.2 L150.5,67.6 L154.2,67.6 L157.8,67.6 L161.5,53.7 L172.5,44.4 L176.2,49.1 L179.9,76.9 L183.5,58.3 L187.2,58.3 L198.2,76.9 L201.9,72.2 L205.5,72.2 L209.2,72.2 L212.9,109.3 L223.9,100.0 L227.6,104.7 L231.2,104.7 L234.9,90.8 L238.6,100.0 L253.3,100.0 L256.9,104.7 L260.6,109.3 L264.3,137.1 L275.3,141.7 L279.0,137.1 L282.6,164.9 L286.3,164.9 L290.0,174.2 L301.0,197.3 L304.6,174.2 L308.3,169.5 L312.0,146.4 L315.7,123.2 L326.7,141.7 L330.3,118.6 L334.0,100.0 L337.7,76.9 L341.4,81.5 L352.4,72.2 L356.0,67.6 L359.7,53.7 L363.4,72.2 L367.0,86.1 L381.7,95.4 L385.4,118.6 L389.1,137.1 L392.7,127.8 L403.8,113.9 L407.4,137.1 L411.1,141.7 L414.8,146.4 L418.4,146.4 L429.4,141.7 L433.1,155.6 L436.8,113.9 L440.5,118.6 L444.1,113.9 L455.1,141.7 L458.8,132.5 L462.5,141.7 L466.1,113.9 L469.8,127.8 L480.8,141.7 L484.5,174.2 L491.8,178.8 L495.5,164.9 L506.5,155.6 L510.2,151.0 L513.9,164.9 L517.5,160.3 L521.2,155.6 L532.2,155.6 L535.9,160.3 L539.6,178.8 L546.9,174.2 L557.9,202.0 L561.6,188.1 L565.2,192.7 L568.9,188.1 L572.6,188.1 L583.6,188.1 L587.3,206.6 L590.9,225.1 L594.6,220.5 L598.3,225.1 L609.3,225.1 L613.0,211.2 L616.6,202.0 L620.3,206.6 L624.0,211.2 L635.0,215.9 L638.7,211.2 L642.3,211.2 L646.0,202.0"/>
+<circle class="chart-dot" cx="646.0" cy="202.0" r="3.5"/>
+<rect class="chart-flag" x="650" y="188.0" width="70" height="28"/>
+<text class="chart-flag-text" x="716" y="208.0" text-anchor="end">0.19pp</text>
+</svg>
