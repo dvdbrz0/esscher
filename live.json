@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-31T19:30:00Z",
+ "asof": "2027-01-01T05:00:00Z",
  "source": "CNBC",
  "note": "Delayed by at least 15 minutes.",
  "quotes": [
@@ -37,6 +37,13 @@
    "time": "2026-12-31T00:00:00Z",
    "change": "+1.6%",
    "dir": "up"
+  },
+  {
+   "label": "Brent",
+   "value": "$90.33",
+   "time": "2027-01-01T05:00:00Z",
+   "change": "0.0%",
+   "dir": "flat"
   }
  ]
 }
